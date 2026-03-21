@@ -1,0 +1,45 @@
+@layer components {
+  .type-meta-eyebrow {
+    @apply text-xs font-bold tracking-widest uppercase;
+  }
+
+  .type-body-sm {
+    @apply text-sm leading-relaxed;
+  }
+
+  .type-body-base {
+    @apply text-base leading-relaxed;
+  }
+
+  .type-body-lg {
+    @apply text-base leading-relaxed md:text-xl;
+  }
+
+  .type-label-display {
+    @apply text-xl font-bold md:text-2xl;
+  }
+
+  .type-title-section {
+    @apply text-[2rem] font-black tracking-tight text-balance uppercase md:text-[2.5rem];
+  }
+
+  .type-title-card {
+    @apply text-[1.75rem] font-black tracking-tight text-balance md:text-[2rem];
+  }
+
+  .type-title-topic {
+    @apply text-[1.5rem] font-bold tracking-tight text-balance md:text-[1.75rem];
+  }
+
+  .type-hero-brand {
+    @apply text-xl font-black tracking-tight uppercase md:text-2xl;
+  }
+
+  .type-hero-title {
+    @apply text-[4rem] leading-[0.94] font-black tracking-[-0.05em] text-balance md:text-[5.25rem] lg:text-[6.25rem];
+  }
+
+  .type-hero-body {
+    @apply text-lg leading-relaxed font-medium md:text-xl;
+  }
+}
